@@ -1,0 +1,27 @@
+boy = input('enter boy name : ').lower().replace(' ','')
+b = list(boy)
+girl = input('enter girl name : ').lower().replace(' ','')
+g = list(girl)
+for i in b:
+    if i in g:
+        b.remove(i)
+        g.remove(i)
+length = len(b)+len(g)
+flames = list('flames')
+while len(flames)>1:
+    index = (length - 1) % len(flames)
+    letter = flames[index]
+    flames.remove(letter)
+res =''.join(flames)
+if res == 'f':
+    print('friends')
+elif res == 'l':
+    print('love')
+elif res == 'a':
+    print('attachment')
+elif res == 'm':
+    print('marriage')
+elif res == 'e':
+    print('enemies')
+else:
+    print('siblings')
